@@ -1,0 +1,1 @@
+This app runs locally for my own eBay seller account and does not collect or share third-party user data.
